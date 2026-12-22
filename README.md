@@ -21,10 +21,10 @@ Na primeira execução, o banco `produtos.db` é criado com 3 produtos de exempl
 ## Testes
 
 ```bash
-dotnet test ApiClaudeCode.slnx
+dotnet test
 ```
 
-Os testes usam xUnit e cobrem a entidade `Produto` e o `ProdutoService`, com um repositório em memória no lugar do banco. Informe o nome da solução: na raiz, `dotnet test` sozinho não funciona, porque há uma solução e um projeto na mesma pasta.
+Os testes usam xUnit e cobrem a entidade `Produto` e o `ProdutoService`, com um repositório em memória no lugar do banco.
 
 No Visual Studio, abra o `ApiClaudeCode.slnx` para ver a API e os testes juntos.
 
