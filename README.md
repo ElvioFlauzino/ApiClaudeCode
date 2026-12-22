@@ -24,9 +24,12 @@ Na primeira execução, o banco `produtos.db` é criado com 3 produtos de exempl
 dotnet test
 ```
 
-Os testes usam xUnit e cobrem a entidade `Produto` e o `ProdutoService`, com um repositório em memória no lugar do banco.
+Os testes usam xUnit e se dividem em:
 
-No Visual Studio, abra o `ApiClaudeCode.slnx` para ver a API e os testes juntos.
+- **Unitários:** a entidade `Produto` e o `ProdutoService`, com um repositório em memória no lugar do banco.
+- **De integração:** os endpoints, com a API completa e um banco SQLite em memória exclusivo por teste. O `produtos.db` não é usado.
+
+No Visual Studio, abra o `ApiClaudeCode.slnx` e use **Teste → Gerenciador de Testes**. O F5 inicia a API, não os testes.
 
 ## Endpoints
 
