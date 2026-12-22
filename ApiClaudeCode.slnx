@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/ApiClaudeCode.Tests/ApiClaudeCode.Tests.csproj" />
+  </Folder>
+  <Project Path="ApiClaudeCode.csproj" />
+</Solution>
