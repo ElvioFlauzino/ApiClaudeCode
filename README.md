@@ -1,5 +1,7 @@
 # API de Produtos
 
+[![Testes](https://github.com/ElvioFlauzino/ApiClaudeCode/actions/workflows/testes.yml/badge.svg?branch=main)](https://github.com/ElvioFlauzino/ApiClaudeCode/actions/workflows/testes.yml)
+
 Web API em ASP.NET Core para gerenciar produtos, feita com Minimal APIs, Entity Framework Core e SQLite, e organizada em camadas segundo a Clean Architecture.
 
 ## Como executar
