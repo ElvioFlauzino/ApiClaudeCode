@@ -18,6 +18,14 @@ Na primeira execução, o banco `produtos.db` é criado com 3 produtos de exempl
 
 > O projeto não usa migrations. Se você alterar o modelo ou o seed, apague o `produtos.db` para que ele seja recriado. Os dados cadastrados serão perdidos.
 
+## Testes
+
+```bash
+dotnet test tests/ApiClaudeCode.Tests
+```
+
+Os testes usam xUnit e cobrem a entidade `Produto` e o `ProdutoService`, com um repositório em memória no lugar do banco. Informe o caminho do projeto: na raiz, `dotnet test` sozinho não executa os testes.
+
 ## Endpoints
 
 | Método | Rota | Descrição | Sucesso | Erros |
