@@ -1,0 +1,31 @@
+@baseUrl = http://localhost:5267
+
+GET {{baseUrl}}/api/produtos
+
+###
+GET {{baseUrl}}/api/produtos/1
+
+###
+POST {{baseUrl}}/api/produtos
+Content-Type: application/json
+
+{
+  "name": "Mouse sem fio",
+  "descricao": "Mouse óptico 1600 DPI",
+  "preco": 89.90,
+  "estoque": 25
+}
+
+###
+PUT {{baseUrl}}/api/produtos/1
+Content-Type: application/json
+
+{
+  "name": "Mouse sem fio",
+  "descricao": "Mouse óptico 1600 DPI",
+  "preco": 79.90,
+  "estoque": 20
+}
+
+###
+DELETE {{baseUrl}}/api/produtos/1
